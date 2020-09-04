@@ -1,6 +1,9 @@
-This page is intended to recommend mods not directly included within the pack itself. Note that client/server sided mods that *are* included in the pack or server files already are not listed here.
+This page is intended to recommend mods not directly included within the pack itself.
 
-Optional mods that the pack provides configuration for are marked with a dagger: †
+Note that:
+
+- Mods included in the pack or server files directly are not listed here.
+- Optional mods that the pack includes configuration files for are indicated.
 
 ## Client Side
 
