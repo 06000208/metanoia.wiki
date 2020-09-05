@@ -1,6 +1,6 @@
-This is a set of categories I have designed to assist in creation of this pack, and it will expand to cover more mods as the pack itself grows.
+This is a set of categories I've designed to assist in creation of this pack, and it will expand to cover more mods as the pack itself grows.
 
-Examples are listed for each category, but note that these mods may not be relevant to the pack.
+Note that the examples given for each category may not be relevant to the pack.
 
 <!-- 
 // These are unfinished potential categories not currently shown on the page
@@ -17,10 +17,16 @@ Dimensions
 Storage
 Building & Deco
 Bit of Everything
-
-### Weapons & Equipment
+Weapons & Equipment
 - https://www.curseforge.com/minecraft/mc-mods/antique-atlas
 - https://www.curseforge.com/minecraft/mc-mods/natures-compass
+// Added
+Information
+Gameplay
+APIs
+Optimization & Fixes
+Pack Mods
+Dependencies
 -->
 
 ### Information
@@ -49,7 +55,7 @@ Seperate from dependencies, these APIs offer notable improvements to minecraft i
 
 ### Optimization & Fixes
 
-Making minecraft have better performance and fixing/patching issues
+Better performance and fixing/patching issues
 
 - [Optifine](https://optifine.net/)
 - [FoamFix](https://www.curseforge.com/minecraft/mc-mods/foamfix-optimization-mod)
@@ -58,7 +64,7 @@ Making minecraft have better performance and fixing/patching issues
 
 ### Pack Mods
 
-Mods which are used to customize/tweak modpacks or provide sweeping/nonspecific mod integrations
+Mods which are used to customize/tweak modpacks or provide sweeping/nonspecific mod compatibility/integrations
 
 - [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
 - [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)
@@ -67,7 +73,8 @@ Mods which are used to customize/tweak modpacks or provide sweeping/nonspecific 
 
 ### Dependencies
 
-These are required by other mods and usually are shared code or utilities for their respective mod developers while not impacting or changing gameplay on their own
+These are required by other mods and are usually shared code or utilities for their respective mod developers while not impacting or changing anything on their own
 
 - [Aroma1997Core](https://www.curseforge.com/minecraft/mc-mods/aroma1997core)
 - [Placebo](https://www.curseforge.com/minecraft/mc-mods/placebo)
+
