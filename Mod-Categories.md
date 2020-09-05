@@ -66,7 +66,7 @@ Better performance and fixing/patching issues
 
 ### Pack Mods
 
-Mods which are used to customize/tweak modpacks or provide sweeping/nonspecific mod compatibility/integrations
+Mods which are used to customize/tweak modpacks, fix mod compatibility, provide integrations or features which make sense in a highly modded game, and remove limitations
 
 - [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
 - [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)
