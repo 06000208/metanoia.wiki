@@ -2,7 +2,7 @@ This is a set of categories I've designed to assist the creation of the pack in 
 
 Note that the examples given for each category may not be relevant to the pack.
 
-When a mod could go in multiple categores, whichever category is highest in the list is used. This is because the categories are ordered by how much they effect gameplay, with some exceptions.
+When a mod could go in multiple categories, whichever category is highest in the list is used. This is because the categories are ordered by how much they effect gameplay, with some exceptions.
 
 ***
 
@@ -44,7 +44,7 @@ Changing or improving minecraft's underlying gameplay through tweaks, removing l
 
 ### APIs
 
-Seperate from dependencies, these APIs offer notable changes or improvements to minecraft's gameplay, rather than just being a dependency for other mods
+Separate from dependencies, these APIs offer notable changes or improvements to minecraft's gameplay, rather than just being a dependency for other mods
 
 - [Baubles](https://www.curseforge.com/minecraft/mc-mods/baubles)
 - [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)
