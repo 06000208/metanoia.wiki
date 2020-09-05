@@ -2,6 +2,8 @@ This is a set of categories I've designed to assist in creation of this pack, an
 
 Note that the examples given for each category may not be relevant to the pack.
 
+***
+
 <!-- 
 // These are unfinished potential categories not currently shown on the page
 Tech
@@ -77,4 +79,3 @@ These are required by other mods and are usually shared code or utilities for th
 
 - [Aroma1997Core](https://www.curseforge.com/minecraft/mc-mods/aroma1997core)
 - [Placebo](https://www.curseforge.com/minecraft/mc-mods/placebo)
-
