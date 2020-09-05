@@ -44,7 +44,7 @@ Changing or improving minecraft's underlying gameplay through tweaks, removing l
 
 ### APIs
 
-Seperate from dependencies, these APIs offer notable improvements to minecraft itself, rather than just being a dependency for other mods
+Seperate from dependencies, these APIs offer notable changes or improvements to minecraft's gameplay, rather than just being a dependency for other mods
 
 - [Baubles](https://www.curseforge.com/minecraft/mc-mods/baubles)
 - [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)
