@@ -47,7 +47,7 @@ Seperate from dependencies, these APIs offer notable improvements to minecraft i
 - [Baubles](https://www.curseforge.com/minecraft/mc-mods/baubles)
 - [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)
 
-### Optimization & Fixes		
+### Optimization & Fixes
 
 Making minecraft have better performance and fixing/patching issues
 
@@ -65,7 +65,7 @@ Mods which are used to customize/tweak modpacks or provide sweeping/nonspecific 
 - [Custom Main Menu](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu)
 - [Akashic Tome](https://www.curseforge.com/minecraft/mc-mods/akashic-tome)
 
-### Dependencies		
+### Dependencies
 
 These are required by other mods and usually are shared code or utilities for their respective mod developers while not impacting or changing gameplay on their own
 
