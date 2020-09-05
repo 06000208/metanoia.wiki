@@ -1,6 +1,6 @@
-This list is up to date with pack version `n/a` and is organized in accordance with [these categories](https://github.com/06000208/metanoia/wiki/Mod-Categories).
+This list is up to date with pack version `n/a` and is organized in accordance with [these categories](https://github.com/06000208/metanoia/wiki/Mod-Categories)
 
-Addons are represented via nested bullet points when applicable.
+Addons are represented via nested bullet points when applicable
 
 For optional mods, see [this page](https://github.com/06000208/metanoia/wiki/Optional-Mods)
 
