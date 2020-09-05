@@ -1,4 +1,4 @@
-This is a set of categories I've designed to assist in creation of this pack, and it will expand to cover more mods as the pack itself grows.
+This is a set of categories I've designed to assist the creation of the pack in an organized fashion, and it will expand to cover more types of mods as the pack itself grows.
 
 Note that the examples given for each category may not be relevant to the pack.
 
