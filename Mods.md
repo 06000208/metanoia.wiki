@@ -6,13 +6,17 @@ For optional mods, see [this page](https://github.com/06000208/metanoia/wiki/Opt
 
 ***
 
+### Gameplay
+
+- [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
+
+### APIs
+
+- [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)
+
 ### Information
 
 - [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)
-
-### Gameplay
-
-### APIs
 
 ### Optimization & Fixes
 
