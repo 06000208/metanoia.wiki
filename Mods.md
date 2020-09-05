@@ -1,4 +1,4 @@
-This list is up to date with pack version `n/a` and organized in accordance with [these categories](https://github.com/06000208/metanoia/wiki/Mod-Categories)
+This list is up to date with pack version `0.0.1` and organized in accordance with [these categories](https://github.com/06000208/metanoia/wiki/Mod-Categories)
 
 Addons are represented via nested bullet points when applicable
 
