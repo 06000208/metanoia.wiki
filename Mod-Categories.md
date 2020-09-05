@@ -25,7 +25,7 @@ Bit of Everything
 
 ### Information
 
-Providing the player with more information and better hud elements without changing the gameplay mechanics involved
+Providing the player with more information, new GUIs, and better hud elements
 
 - [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei)
 - [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)
@@ -34,7 +34,7 @@ Providing the player with more information and better hud elements without chang
 
 ### Gameplay
 
-Mods which focus on changing or improving minecraft's underlying gameplay through tweaks or new player abilities
+Changing or improving minecraft's underlying gameplay through tweaks or new player abilities
 
 - [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
 - [Quick Leaf Decay](https://www.curseforge.com/minecraft/mc-mods/quick-leaf-decay)
