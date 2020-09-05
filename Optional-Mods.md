@@ -3,7 +3,7 @@ This page is intended to list mods not included within the pack itself to give e
 Note that:
 
 - Mods already included in the pack or server files are not listed here
-- I have marked mods that I'm not confident recommending with an asterisk
+- Mods I'm not confident recommending are marked with an asterisk
 
 ## Client Side
 
