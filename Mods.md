@@ -4,6 +4,8 @@ Addons are represented via nested bullet points when applicable
 
 For optional mods, see [this page](https://github.com/06000208/metanoia/wiki/Optional-Mods)
 
+***
+
 ### Information
 
 - [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin)
@@ -18,10 +20,17 @@ For optional mods, see [this page](https://github.com/06000208/metanoia/wiki/Opt
 - [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)
 - [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
 - [VanillaFix](https://www.curseforge.com/minecraft/mc-mods/vanillafix)
+- [Phosphor (Forge)](https://www.curseforge.com/minecraft/mc-mods/phosphor-forge)
+- [Unloader](https://www.curseforge.com/minecraft/mc-mods/unloader)
+- [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps)
+- [FastWorkbench](https://www.curseforge.com/minecraft/mc-mods/fastworkbench)
+- [FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)
+- [Born in a Barn](https://www.curseforge.com/minecraft/mc-mods/born-in-a-barn)
 
 ### Pack Mods
 
+- [NotEnoughIDs](https://www.curseforge.com/minecraft/mc-mods/notenoughids)
+
 ### Dependencies
 
-### Optimization & Fixes
-
+- [Placebo](https://www.curseforge.com/minecraft/mc-mods/placebo) (FastWorkbench, FastFurnace)
